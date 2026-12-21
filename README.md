@@ -45,8 +45,7 @@ DT013_ABAC_API/
 ├── report/
 │   ├── Bao_cao_cuoi_ky_DT013_ABAC.docx      # Báo cáo cuối kỳ định dạng Microsoft Word (41 trang)
 │   ├── Bao_cao_cuoi_ky_DT013_ABAC.pdf       # Bản PDF xuất từ báo cáo Word để đối chiếu
-│   ├── Bao_cao_cuoi_ky_DT013_Slide.pptx     # Slide thuyết trình báo cáo cuối kỳ
-│   └── diagrams/                            # File sơ đồ gốc Draw.io (Hình 1.2, 2.1, 2.2)
+│   └── Bao_cao_cuoi_ky_DT013_Slide.pptx     # Slide thuyết trình báo cáo cuối kỳ
 ├── scripts/
 │   ├── prepare_datasets_and_survey.py       # Xác thực 16 DOI qua CrossRef, tiền xử lý & chia mù 70/15/15
 │   ├── run_comprehensive_benchmark.py       # Huấn luyện, khóa ngưỡng Val, Bootstrap 1000x & XAI
