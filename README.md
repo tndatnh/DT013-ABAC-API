@@ -43,8 +43,6 @@ DT013_ABAC_API/
 │   ├── e2e_pep_http_test_results.json       # Kết quả 8/8 kịch bản kiểm thử HTTP trực tiếp qua PEP
 │   └── figures/                             # 8 biểu đồ số liệu thực nghiệm do code Python sinh ra (300 DPI)
 ├── report/
-│   ├── Bao_cao_cuoi_ky_DT013_ABAC.docx      # Báo cáo cuối kỳ định dạng Microsoft Word (41 trang)
-│   ├── Bao_cao_cuoi_ky_DT013_ABAC.pdf       # Bản PDF xuất từ báo cáo Word để đối chiếu
 │   └── Bao_cao_cuoi_ky_DT013_Slide.pptx     # Slide thuyết trình báo cáo cuối kỳ
 ├── scripts/
 │   ├── prepare_datasets_and_survey.py       # Xác thực 16 DOI qua CrossRef, tiền xử lý & chia mù 70/15/15
