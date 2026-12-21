@@ -1,0 +1,32 @@
+{
+  "dataset": "data/abac_requests_test.json",
+  "sample_count": 120,
+  "baseline_rbac": {
+    "Total": 120,
+    "TP (Attacks Blocked)": 0,
+    "TN (Legit Allowed)": 74,
+    "FP (False Alarm)": 0,
+    "FN (Attacks Missed)": 46,
+    "Accuracy": 0.6166666666666667,
+    "Precision (Attack Class)": 0.0,
+    "Recall (Attack Class)": 0.0,
+    "F1-Score (Attack Class)": 0.0
+  },
+  "proposed_abac": {
+    "Total": 120,
+    "TP (Attacks Blocked)": 46,
+    "TN (Legit Allowed)": 74,
+    "FP (False Alarm)": 0,
+    "FN (Attacks Missed)": 0,
+    "Accuracy": 1.0,
+    "Precision (Attack Class)": 1.0,
+    "Recall (Attack Class)": 1.0,
+    "F1-Score (Attack Class)": 1.0
+  },
+  "latency_ms": {
+    "p50": 0.0007,
+    "p95": 0.0014,
+    "p99": 0.0032,
+    "avg": 0.0008
+  }
+}

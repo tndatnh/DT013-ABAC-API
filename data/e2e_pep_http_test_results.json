@@ -1,0 +1,96 @@
+{
+  "total_tests": 8,
+  "passed_tests": 8,
+  "pass_rate": 1.0,
+  "mean_e2e_http_latency_ms": 89.766,
+  "cases": [
+    {
+      "test_case": "TC1_Public_Menu_Read_Allow",
+      "http_request": "GET /menu/",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "e2e_latency_ms": 139.3,
+      "audit_id": "46bd7819-9c45-4996-af55-e592ba13cdd1",
+      "winning_rule": "ALLOW_PASSTHROUGH",
+      "reason": "Authorized HTTP Execution"
+    },
+    {
+      "test_case": "TC2_Unauthenticated_Order_Read_Deny",
+      "http_request": "GET /orders/1",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 18.015,
+      "audit_id": "f32b03e5-e346-4f54-81e2-bcd117009711",
+      "winning_rule": "RULE_0_AUTH",
+      "reason": "[SCP Tier 1 Hard Barrier] Unauthenticated request to protected asset"
+    },
+    {
+      "test_case": "TC3_Dark_Endpoint_Delivery_Deny",
+      "http_request": "GET /delivery",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 3.844,
+      "audit_id": "bf9fa298-d68d-432b-9c4a-16ba5c1c3a80",
+      "winning_rule": "RULE_0_AUTH",
+      "reason": "[SCP Tier 1 Hard Barrier] Unauthenticated request to protected asset"
+    },
+    {
+      "test_case": "TC4_Customer_Own_Order_Allow",
+      "http_request": "GET /orders/3",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "e2e_latency_ms": 313.723,
+      "audit_id": "094a110e-cea6-4e69-9814-59c7907456f0",
+      "winning_rule": null,
+      "reason": null
+    },
+    {
+      "test_case": "TC5_BOLA_CrossCustomer_Order_Attack_Deny",
+      "http_request": "GET /orders/1",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 7.515,
+      "audit_id": "aea0afc4-2b97-44ef-8ece-26e34696b887",
+      "winning_rule": "RULE_5_BOLA_OWNERSHIP",
+      "reason": "[SCP Tier 1 Hard Barrier] Ownership mismatch: subject.id (5) != resource.owner_id (6)"
+    },
+    {
+      "test_case": "TC6_BFLA_Customer_Delete_Menu_Deny",
+      "http_request": "DELETE /menu/1",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 76.782,
+      "audit_id": "e59ba316-96d7-4f89-a9af-8efff90aaf18",
+      "winning_rule": "RULE_4_MENU_BFLA",
+      "reason": "[SCP Tier 2 Context Barrier] Role 'Customer' unauthorized to modify menu items (BFLA)"
+    },
+    {
+      "test_case": "TC7_Privilege_Escalation_Deny",
+      "http_request": "PUT /users/update_role",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 77.399,
+      "audit_id": "1e512566-11e6-4873-9ee3-6a671516e802",
+      "winning_rule": "RULE_3_PRIV_ESC",
+      "reason": "[SCP Tier 1 Hard Barrier] Role alteration permitted strictly for Chef/Admin"
+    },
+    {
+      "test_case": "TC8_After_Hours_Mutation_Context_Deny",
+      "http_request": "POST /orders/",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "e2e_latency_ms": 81.553,
+      "audit_id": "80488a5c-09d7-4e83-87a8-df7b1cb13e33",
+      "winning_rule": "RULE_1_TEMPORAL",
+      "reason": "[SCP Tier 2 Context Barrier] Mutation action 'create' forbidden outside business hours"
+    }
+  ]
+}

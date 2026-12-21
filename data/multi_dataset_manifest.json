@@ -1,0 +1,82 @@
+{
+  "seed": 42,
+  "verified_papers_count": 16,
+  "amazon_dataset": {
+    "dataset_name": "Amazon.com - Employee Access Challenge (Kaggle / OpenML ID 4135)",
+    "source_url": "https://www.openml.org/d/4135",
+    "raw_samples": 32769,
+    "duplicates_removed": 0,
+    "clean_unique_samples": 32769,
+    "positive_allow_count": 30872,
+    "negative_deny_count": 1897,
+    "allow_ratio": 0.9421,
+    "deny_ratio": 0.0579,
+    "feature_columns": [
+      "RESOURCE",
+      "MGR_ID",
+      "ROLE_ROLLUP_1",
+      "ROLE_ROLLUP_2",
+      "ROLE_DEPTNAME",
+      "ROLE_TITLE",
+      "ROLE_FAMILY_DESC",
+      "ROLE_FAMILY",
+      "ROLE_CODE"
+    ],
+    "attribute_cardinalities": {
+      "RESOURCE": 7518,
+      "MGR_ID": 4243,
+      "ROLE_ROLLUP_1": 128,
+      "ROLE_ROLLUP_2": 177,
+      "ROLE_DEPTNAME": 449,
+      "ROLE_TITLE": 343,
+      "ROLE_FAMILY_DESC": 2358,
+      "ROLE_FAMILY": 67,
+      "ROLE_CODE": 343
+    },
+    "splits": {
+      "train": {
+        "samples": 22938,
+        "allow": 21610,
+        "deny": 1328,
+        "sha256": "fe4439d0e43a4899962e0304a2bcd2902248fb43971205819ebe25a6a00a5830"
+      },
+      "val": {
+        "samples": 4915,
+        "allow": 4631,
+        "deny": 284,
+        "sha256": "4a4030f7f47ccd9799e7198b97208e8465b0571166b626b11263226201813819"
+      },
+      "test": {
+        "samples": 4916,
+        "allow": 4631,
+        "deny": 285,
+        "sha256": "96568cb4141397aba627bb82516a3c613b34f0a0cbde425e1d5c11cf4394ce09"
+      }
+    },
+    "leakage_check": "PASSED (0 overlapping feature vectors across Train/Val/Test)"
+  },
+  "dvra_v2_dataset": {
+    "dataset_name": "DVRA Internal API Security & Telemetry Suite v2.0",
+    "total_unique_samples": 897,
+    "allow_samples": 467,
+    "deny_samples": 430,
+    "splits": {
+      "train": {
+        "samples": 627,
+        "allow": 326,
+        "deny": 301
+      },
+      "val": {
+        "samples": 135,
+        "allow": 70,
+        "deny": 65
+      },
+      "test": {
+        "samples": 135,
+        "allow": 71,
+        "deny": 64
+      }
+    },
+    "leakage_check": "PASSED (SHA-256 feature-only deduplication prior to 70/15/15 stratified split)"
+  }
+}

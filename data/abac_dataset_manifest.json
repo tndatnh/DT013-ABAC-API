@@ -1,0 +1,65 @@
+{
+  "dataset_name": "DVRA ABAC Benchmark Request Evaluation Suite",
+  "version": "1.0.0",
+  "random_seed": 42,
+  "train_set": {
+    "path": "data/abac_requests_train.json",
+    "samples": 477,
+    "sha256": "e4877081f0e83a0e796e8b5ea94319031e0c69948dd559b3914850ce8ab245d8",
+    "distribution": {
+      "total": 477,
+      "ALLOW": 273,
+      "DENY": 204,
+      "violations": {
+        "NONE": 273,
+        "BOLA_IDOR": 87,
+        "TEMPORAL_CONTEXT_VIOLATION": 89,
+        "BFLA_ROLE_BYPASS": 26,
+        "UNAUTHORIZED_PRIVILEGE_ESCALATION": 2
+      }
+    }
+  },
+  "test_set": {
+    "path": "data/abac_requests_test.json",
+    "samples": 120,
+    "sha256": "26fdacd34a8ed80f84ed53ed604746d16fd7abc586c209242ad9e8e018c85ff3",
+    "distribution": {
+      "total": 120,
+      "ALLOW": 74,
+      "DENY": 46,
+      "violations": {
+        "NONE": 74,
+        "BOLA_IDOR": 20,
+        "TEMPORAL_CONTEXT_VIOLATION": 15,
+        "BFLA_ROLE_BYPASS": 10,
+        "UNAUTHORIZED_PRIVILEGE_ESCALATION": 1
+      }
+    }
+  },
+  "attributes_schema": {
+    "subject": [
+      "id",
+      "role",
+      "dept",
+      "is_auth"
+    ],
+    "resource": [
+      "type",
+      "id",
+      "owner_id",
+      "status"
+    ],
+    "action": [
+      "read",
+      "create",
+      "update",
+      "delete",
+      "escalate"
+    ],
+    "context": [
+      "time",
+      "network",
+      "workflow_step"
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "project": "DT013 - ABAC Policy Engine for Internal APIs",
+  "dataset_name": "Damn Vulnerable RESTaurant API Game (DVRA)",
+  "git_commit": "d32d09972aec7830f5f1d4a5d274cac7aae7eb82",
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "db_stats": {
+    "tables": {
+      "users": {
+        "count": 6,
+        "by_role": {
+          "Chef": 1,
+          "Employee": 2,
+          "Customer": 3
+        }
+      },
+      "menu_items": {
+        "count": 14
+      },
+      "orders": {
+        "count": 3
+      },
+      "discount_coupons": {
+        "count": 0
+      }
+    }
+  },
+  "total_exposed_endpoints": 21,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/healthcheck",
+      "summary": "Healthcheck",
+      "tags": [
+        "healthcheck"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "GET",
+      "path": "/menu",
+      "summary": "Get Menu",
+      "tags": [
+        "menu"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "PUT",
+      "path": "/menu",
+      "summary": "Create Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "DELETE",
+      "path": "/menu/{item_id}",
+      "summary": "Delete Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 1
+    },
+    {
+      "method": "PUT",
+      "path": "/menu/{item_id}",
+      "summary": "Update Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 1
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "summary": "Create Order",
+      "tags": [
+        "orders"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "GET",
+      "path": "/orders",
+      "summary": "Get Orders",
+      "tags": [
+        "orders"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 2
+    },
+    {
+      "method": "GET",
+      "path": "/orders/{order_id}",
+      "summary": "Get Order",
+      "tags": [
+        "orders"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 1
+    },
+    {
+      "method": "GET",
+      "path": "/orders/status/{order_id}",
+      "summary": "Get Order Status",
+      "tags": [
+        "orders"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 1
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "summary": "Get Profile",
+      "tags": [
+        "auth"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "PUT",
+      "path": "/profile",
+      "summary": "Update Profile",
+      "tags": [
+        "auth"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "PATCH",
+      "path": "/profile",
+      "summary": "Patch Profile",
+      "tags": [
+        "auth"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "POST",
+      "path": "/token",
+      "summary": "Get Token",
+      "tags": [
+        "auth"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "POST",
+      "path": "/register",
+      "summary": "Register User",
+      "tags": [
+        "auth"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "POST",
+      "path": "/reset-password",
+      "summary": "Reset Password",
+      "tags": [
+        "auth"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "POST",
+      "path": "/reset-password/new-password",
+      "summary": "Set New Password",
+      "tags": [
+        "auth"
+      ],
+      "security": [],
+      "parameters_count": 0
+    },
+    {
+      "method": "GET",
+      "path": "/admin/stats/disk",
+      "summary": "Get Disk Usage Stats",
+      "tags": [
+        "admin"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 1
+    },
+    {
+      "method": "PUT",
+      "path": "/users/update_role",
+      "summary": "Update User Role",
+      "tags": [
+        "users"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "GET",
+      "path": "/referral-code",
+      "summary": "Get Referral Code Endpoint",
+      "tags": [
+        "referrals"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "POST",
+      "path": "/apply-referral",
+      "summary": "Apply Referral Code",
+      "tags": [
+        "referrals"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    },
+    {
+      "method": "GET",
+      "path": "/discount-coupons",
+      "summary": "Get Discount Coupons",
+      "tags": [
+        "referrals"
+      ],
+      "security": [
+        {
+          "OAuth2PasswordBearer": []
+        }
+      ],
+      "parameters_count": 0
+    }
+  ],
+  "hidden_endpoints": [
+    {
+      "method": "GET",
+      "path": "/delivery/orders",
+      "reason": "include_in_schema=False, unauthenticated BFLA"
+    },
+    {
+      "method": "GET",
+      "path": "/debug/info",
+      "reason": "include_in_schema=False, internal diagnostics"
+    }
+  ],
+  "manifest_checksums": {
+    "pyproject.toml": {
+      "sha256": "0850886c699226e5e052fef29aa926454fb61eac68fbd249f7fc4a81816ab5f3",
+      "size_bytes": 1155
+    },
+    "docker-compose.yml": {
+      "sha256": "a329b92fd61be49401a5ba68624fa45a1564713a9c79a681880c7ed7c1888527",
+      "size_bytes": 966
+    },
+    "app/main.py": {
+      "sha256": "2a866a4aa98b7e0631ef770055c53e327ff5c8206e6c2aa1a6d769acdee82156",
+      "size_bytes": 1644
+    },
+    "app/init.py": {
+      "sha256": "fbdc06590e84e73522b28a700d729663d094e859e8dc44d2f0ab06d152ed1356",
+      "size_bytes": 9100
+    },
+    "app/db/models.py": {
+      "sha256": "ca10fd6274e2cbbb6d412cad86e72e4ce08ad9bc5bbfce75dae5971999a1accd",
+      "size_bytes": 3145
+    },
+    "app/apis/orders/services/get_order_service.py": {
+      "sha256": "7030ded11376700077597f494ed5ca7a6ab6dd905a20fd84f6deeeaaded29f30",
+      "size_bytes": 665
+    },
+    "app/apis/orders/services/create_order_service.py": {
+      "sha256": "84e6977baca45711f3b84d5c76ce65c153299e70a071b0e6ec708e1b63a0f1b0",
+      "size_bytes": 2716
+    },
+    "app/apis/menu/services/delete_menu_item_service.py": {
+      "sha256": "9f90142d3f690eaf48af945a3b3a8f0c6f02ce3cd6abae4d7f8ace0c95a553c6",
+      "size_bytes": 661
+    },
+    "app/apis/users/services/update_user_role_service.py": {
+      "sha256": "82f98a11e8399b8069edf3534a50832964572ea439ec142ca5c93566d031b56c",
+      "size_bytes": 972
+    }
+  }
+}

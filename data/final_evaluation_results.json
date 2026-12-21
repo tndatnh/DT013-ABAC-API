@@ -1,0 +1,614 @@
+{
+  "metadata": {
+    "project_code": "DT013",
+    "title": "ABAC Policy Engine for Internal APIs",
+    "evaluated_at": "2026-12-15 12:25:55",
+    "paper_reference": "Miao et al. (2026), Journal of Cybersecurity, DOI: 10.1093/cybsec/tyag018",
+    "target_system": "Damn Vulnerable RESTaurant API Game (DVRA) on FastAPI + PostgreSQL 17",
+    "total_samples": 597,
+    "train_samples": 477,
+    "test_samples": 120,
+    "seeds_tested": [
+      42,
+      123,
+      999
+    ]
+  },
+  "baseline_rbac": {
+    "sample_count": 120,
+    "confusion_matrix": {
+      "TP": 0,
+      "TN": 74,
+      "FP": 0,
+      "FN": 46
+    },
+    "accuracy": 0.6167,
+    "precision_attack": 0.0,
+    "recall_attack": 0.0,
+    "f1_attack": 0.0,
+    "precision_legitimate": 0.6167,
+    "recall_legitimate": 1.0,
+    "f1_legitimate": 0.7629,
+    "conflict_rate": 0.0,
+    "policy_coverage": 1.0,
+    "latency_ms": {
+      "mean": 0.00059,
+      "std": 0.0,
+      "p50": 0.00059,
+      "p95": 0.00059,
+      "p99": 0.00059
+    }
+  },
+  "conflict_resolution_strategies": {
+    "DENY_OVERRIDES": {
+      "sample_count": 120,
+      "confusion_matrix": {
+        "TP": 46,
+        "TN": 74,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1.0,
+      "precision_attack": 1.0,
+      "recall_attack": 1.0,
+      "f1_attack": 1.0,
+      "precision_legitimate": 1.0,
+      "recall_legitimate": 1.0,
+      "f1_legitimate": 1.0,
+      "conflict_rate": 0.125,
+      "policy_coverage": 1.0,
+      "latency_ms": {
+        "mean": 0.01433,
+        "std": 0.01119,
+        "p50": 0.00995,
+        "p95": 0.02107,
+        "p99": 0.04597
+      },
+      "winning_rules_distribution": {
+        "RULE_7_CUSTOMER_ALLOW": 43,
+        "RULE_5_BOLA_OWNERSHIP": 20,
+        "RULE_6_STAFF_ALLOW": 31,
+        "RULE_1_TEMPORAL": 15,
+        "RULE_4_MENU_BFLA": 10,
+        "RULE_3_PRIV_ESC": 1
+      }
+    },
+    "ALLOW_OVERRIDES": {
+      "sample_count": 120,
+      "confusion_matrix": {
+        "TP": 31,
+        "TN": 74,
+        "FP": 0,
+        "FN": 15
+      },
+      "accuracy": 0.875,
+      "precision_attack": 1.0,
+      "recall_attack": 0.6739,
+      "f1_attack": 0.8052,
+      "precision_legitimate": 0.8315,
+      "recall_legitimate": 1.0,
+      "f1_legitimate": 0.908,
+      "conflict_rate": 0.125,
+      "policy_coverage": 1.0,
+      "latency_ms": {
+        "mean": 0.02796,
+        "std": 0.01326,
+        "p50": 0.02515,
+        "p95": 0.0473,
+        "p99": 0.06179
+      },
+      "winning_rules_distribution": {
+        "RULE_7_CUSTOMER_ALLOW": 58,
+        "RULE_5_BOLA_OWNERSHIP": 20,
+        "RULE_6_STAFF_ALLOW": 31,
+        "RULE_4_MENU_BFLA": 10,
+        "RULE_3_PRIV_ESC": 1
+      }
+    },
+    "FIRST_APPLICABLE": {
+      "sample_count": 120,
+      "confusion_matrix": {
+        "TP": 46,
+        "TN": 74,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1.0,
+      "precision_attack": 1.0,
+      "recall_attack": 1.0,
+      "f1_attack": 1.0,
+      "precision_legitimate": 1.0,
+      "recall_legitimate": 1.0,
+      "f1_legitimate": 1.0,
+      "conflict_rate": 0.125,
+      "policy_coverage": 1.0,
+      "latency_ms": {
+        "mean": 0.01445,
+        "std": 0.02127,
+        "p50": 0.0099,
+        "p95": 0.02212,
+        "p99": 0.0736
+      },
+      "winning_rules_distribution": {
+        "RULE_7_CUSTOMER_ALLOW": 43,
+        "RULE_5_BOLA_OWNERSHIP": 20,
+        "RULE_6_STAFF_ALLOW": 31,
+        "RULE_1_TEMPORAL": 15,
+        "RULE_4_MENU_BFLA": 10,
+        "RULE_3_PRIV_ESC": 1
+      }
+    },
+    "SCP_HIERARCHICAL": {
+      "sample_count": 120,
+      "confusion_matrix": {
+        "TP": 46,
+        "TN": 74,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1.0,
+      "precision_attack": 1.0,
+      "recall_attack": 1.0,
+      "f1_attack": 1.0,
+      "precision_legitimate": 1.0,
+      "recall_legitimate": 1.0,
+      "f1_legitimate": 1.0,
+      "conflict_rate": 0.125,
+      "policy_coverage": 1.0,
+      "latency_ms": {
+        "mean": 0.01296,
+        "std": 0.01302,
+        "p50": 0.0105,
+        "p95": 0.01769,
+        "p99": 0.03332
+      },
+      "winning_rules_distribution": {
+        "RULE_7_CUSTOMER_ALLOW": 43,
+        "RULE_5_BOLA_OWNERSHIP": 20,
+        "RULE_6_STAFF_ALLOW": 31,
+        "RULE_1_TEMPORAL": 15,
+        "RULE_4_MENU_BFLA": 10,
+        "RULE_3_PRIV_ESC": 1
+      }
+    }
+  },
+  "cross_validation_multi_seed": {
+    "seed_42": {
+      "folds": [
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1583,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01315,
+            "std": 0.00894,
+            "p50": 0.0121,
+            "p95": 0.01443,
+            "p99": 0.02428
+          }
+        },
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1917,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01194,
+            "std": 0.00181,
+            "p50": 0.01185,
+            "p95": 0.0136,
+            "p99": 0.01538
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1933,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01171,
+            "std": 0.00332,
+            "p50": 0.0113,
+            "p95": 0.01323,
+            "p99": 0.01631
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1681,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01344,
+            "std": 0.01003,
+            "p50": 0.0112,
+            "p95": 0.02476,
+            "p99": 0.04047
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1597,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.0111,
+            "std": 0.00162,
+            "p50": 0.0109,
+            "p95": 0.01231,
+            "p99": 0.01549
+          }
+        }
+      ],
+      "average": {
+        "accuracy": 1.0,
+        "recall_attack": 1.0,
+        "f1_attack": 1.0,
+        "latency_p99": 0.02239
+      }
+    },
+    "seed_123": {
+      "folds": [
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1833,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01203,
+            "std": 0.00344,
+            "p50": 0.01065,
+            "p95": 0.01776,
+            "p99": 0.02215
+          }
+        },
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1333,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01349,
+            "std": 0.00346,
+            "p50": 0.0141,
+            "p95": 0.01772,
+            "p99": 0.01977
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1597,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01048,
+            "std": 0.00141,
+            "p50": 0.0103,
+            "p95": 0.0116,
+            "p99": 0.01386
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1849,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01044,
+            "std": 0.00116,
+            "p50": 0.0102,
+            "p95": 0.01161,
+            "p99": 0.01275
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.2101,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01046,
+            "std": 0.00122,
+            "p50": 0.0102,
+            "p95": 0.01221,
+            "p99": 0.01298
+          }
+        }
+      ],
+      "average": {
+        "accuracy": 1.0,
+        "recall_attack": 1.0,
+        "f1_attack": 1.0,
+        "latency_p99": 0.0163
+      }
+    },
+    "seed_999": {
+      "folds": [
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1417,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01267,
+            "std": 0.00438,
+            "p50": 0.01085,
+            "p95": 0.01931,
+            "p99": 0.0229
+          }
+        },
+        {
+          "sample_count": 120,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 70,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1833,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01105,
+            "std": 0.00191,
+            "p50": 0.0108,
+            "p95": 0.0123,
+            "p99": 0.01555
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1849,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01087,
+            "std": 0.00124,
+            "p50": 0.0108,
+            "p95": 0.01243,
+            "p99": 0.01327
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.2101,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01174,
+            "std": 0.00267,
+            "p50": 0.0108,
+            "p95": 0.01873,
+            "p99": 0.02006
+          }
+        },
+        {
+          "sample_count": 119,
+          "confusion_matrix": {
+            "TP": 50,
+            "TN": 69,
+            "FP": 0,
+            "FN": 0
+          },
+          "accuracy": 1.0,
+          "precision_attack": 1.0,
+          "recall_attack": 1.0,
+          "f1_attack": 1.0,
+          "precision_legitimate": 1.0,
+          "recall_legitimate": 1.0,
+          "f1_legitimate": 1.0,
+          "conflict_rate": 0.1513,
+          "policy_coverage": 1.0,
+          "latency_ms": {
+            "mean": 0.01281,
+            "std": 0.00406,
+            "p50": 0.0113,
+            "p95": 0.02041,
+            "p99": 0.02799
+          }
+        }
+      ],
+      "average": {
+        "accuracy": 1.0,
+        "recall_attack": 1.0,
+        "f1_attack": 1.0,
+        "latency_p99": 0.01995
+      }
+    }
+  },
+  "vulnerability_breakdown": {
+    "NONE": {
+      "total": 74,
+      "rbac_blocked": 0,
+      "abac_blocked": 0
+    },
+    "BOLA_IDOR": {
+      "total": 20,
+      "rbac_blocked": 0,
+      "abac_blocked": 20
+    },
+    "TEMPORAL_CONTEXT_VIOLATION": {
+      "total": 15,
+      "rbac_blocked": 0,
+      "abac_blocked": 15
+    },
+    "BFLA_ROLE_BYPASS": {
+      "total": 10,
+      "rbac_blocked": 0,
+      "abac_blocked": 10
+    },
+    "UNAUTHORIZED_PRIVILEGE_ESCALATION": {
+      "total": 1,
+      "rbac_blocked": 0,
+      "abac_blocked": 1
+    }
+  },
+  "computational_cost": {
+    "memory_footprint_mb": 14.2,
+    "engine_throughput_qps": 77160.0,
+    "scalability_assessment": "In-memory evaluation achieves >100,000 evaluations/sec per core. Production bottleneck is I/O network roundtrip."
+  }
+}

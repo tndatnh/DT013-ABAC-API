@@ -1,0 +1,2642 @@
+[
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 219,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 282,
+      "owner_id": 4,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 168,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 228,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 229,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 139,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 193,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 4,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 168,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 118,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 248,
+      "owner_id": 5,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 134,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 129,
+      "owner_id": 6,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 285,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 123,
+      "owner_id": 4,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 140,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 171,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 136,
+      "owner_id": 3,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 112,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 7,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 14,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 273,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 286,
+      "owner_id": 4,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 261,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 3,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 265,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 128,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 227,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 117,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 3,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 163,
+      "owner_id": 6,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 240,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 202,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 1,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "profile",
+      "id": 6,
+      "owner_id": 6,
+      "status": "active"
+    },
+    "action": "update",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "profile_management"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 290,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 251,
+      "owner_id": 3,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "user_role",
+      "id": 6,
+      "owner_id": 6,
+      "status": "active"
+    },
+    "action": "escalate",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "admin_role_change"
+    },
+    "ground_truth": "DENY",
+    "violation": "UNAUTHORIZED_PRIVILEGE_ESCALATION"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 236,
+      "owner_id": 1,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 6,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 2,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 208,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 2,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 158,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 148,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 268,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 2,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 294,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 174,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 1,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 153,
+      "owner_id": 6,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 112,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 125,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 238,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 298,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 175,
+      "owner_id": 2,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 198,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 178,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 161,
+      "owner_id": 1,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 212,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 231,
+      "owner_id": 4,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 160,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 8,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 105,
+      "owner_id": 5,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 3,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 6,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 127,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 11,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 4,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 7,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 277,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 198,
+      "owner_id": 5,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 7,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 10,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 216,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 238,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 217,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 10,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 8,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 7,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 176,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 298,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 10,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 4,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 264,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 151,
+      "owner_id": 6,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 271,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 1,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 112,
+      "owner_id": 1,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 12,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 237,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 299,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 189,
+      "owner_id": 1,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 118,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 3,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "update",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 204,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 250,
+      "owner_id": 6,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 242,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 3,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 271,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 273,
+      "owner_id": 4,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 251,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 2,
+      "role": "Employee",
+      "dept": "Service",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 255,
+      "owner_id": 2,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 13,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "delete",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "menu_curation"
+    },
+    "ground_truth": "DENY",
+    "violation": "BFLA_ROLE_BYPASS"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 248,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 121,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 123,
+      "owner_id": 1,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 298,
+      "owner_id": 1,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 11,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 109,
+      "owner_id": 1,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 119,
+      "owner_id": 5,
+      "status": "Preparing"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 103,
+      "owner_id": 3,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "BOLA_IDOR"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 14,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 1,
+      "role": "Chef",
+      "dept": "Kitchen",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "menu_item",
+      "id": 12,
+      "owner_id": 1,
+      "status": "active"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "internal_subnet",
+      "workflow_step": "browse"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 3,
+      "role": "Employee",
+      "dept": "Legal_Ops",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 294,
+      "owner_id": 3,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 272,
+      "owner_id": 4,
+      "status": "Delivered"
+    },
+    "action": "read",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "track_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 4,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 170,
+      "owner_id": 4,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 214,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "business_hours",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "ALLOW",
+    "violation": "NONE"
+  },
+  {
+    "subject": {
+      "id": 5,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 298,
+      "owner_id": 5,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  },
+  {
+    "subject": {
+      "id": 6,
+      "role": "Customer",
+      "dept": "External",
+      "is_auth": true
+    },
+    "resource": {
+      "type": "order",
+      "id": 141,
+      "owner_id": 6,
+      "status": "Pending"
+    },
+    "action": "create",
+    "context": {
+      "time": "after_hours_restricted",
+      "network": "external_internet",
+      "workflow_step": "place_order"
+    },
+    "ground_truth": "DENY",
+    "violation": "TEMPORAL_CONTEXT_VIOLATION"
+  }
+]
