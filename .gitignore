@@ -28,6 +28,8 @@ Thumbs.db
 # Temporary scratch / outdated drafts
 test_ppt.pptx
 report/evidence_images/hutech_logo_template.png
+report/*.docx
+report/*.pdf
 report/Bao_cao_giua_ky_*
 report/tyag018_Dich_Tieng_Viet.*
 docs/Bao_cao_giua_ky_*
