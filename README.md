@@ -41,13 +41,12 @@ DT013_ABAC_API/
 │   ├── dvra_v2_train.json / val / test      # Tập dữ liệu DVRA v2.0 (897 mẫu chia 70/15/15)
 │   ├── comprehensive_final_benchmark.json   # Kết quả đối chứng, Bootstrap 95% CI, Multi-seed & XAI
 │   ├── e2e_pep_http_test_results.json       # Kết quả 8/8 kịch bản kiểm thử HTTP trực tiếp qua PEP
-│   └── figures/                             # Các biểu đồ thực nghiệm chuẩn xuất bản (300 DPI)
+│   └── figures/                             # 8 biểu đồ số liệu thực nghiệm do code Python sinh ra (300 DPI)
 ├── report/
 │   ├── Bao_cao_cuoi_ky_DT013_ABAC.docx      # Báo cáo cuối kỳ định dạng Microsoft Word (41 trang)
 │   ├── Bao_cao_cuoi_ky_DT013_ABAC.pdf       # Bản PDF xuất từ báo cáo Word để đối chiếu
 │   ├── Bao_cao_cuoi_ky_DT013_Slide.pptx     # Slide thuyết trình báo cáo cuối kỳ
-│   ├── diagrams/                            # File sơ đồ gốc Draw.io (Hình 1.2, 2.1, 2.2)
-│   └── evidence_images/                     # Toàn bộ hình ảnh, sơ đồ và biểu đồ chèn trong báo cáo
+│   └── diagrams/                            # File sơ đồ gốc Draw.io (Hình 1.2, 2.1, 2.2)
 ├── scripts/
 │   ├── prepare_datasets_and_survey.py       # Xác thực 16 DOI qua CrossRef, tiền xử lý & chia mù 70/15/15
 │   ├── run_comprehensive_benchmark.py       # Huấn luyện, khóa ngưỡng Val, Bootstrap 1000x & XAI
